@@ -8,7 +8,7 @@
 # link_text (optional, defaults to "View <type>"), data (optional), notes (optional, Markdown),
 # extra_links (optional list of {text, url}).
 
-updated: "October 2026"
+updated: "December 2026"
 
 sections:
   - id: openadmet-overviews
@@ -79,6 +79,20 @@ sections:
     kind: community
     data_label: Data used
     papers:
+      - title: "A latent ability model for benchmarking molecular representations"
+        authors: "Dassanayake, McNutt, Rich (Inductive Bio)"
+        type: Preprint
+        venue: "ChemRxiv, Nov 2026"
+        url: "https://doi.org/10.26434/chemrxiv.15011649/v1"
+        data: "ADMET + potency (7 endpoints), challenge test sets"
+        notes: "Benchmark of 35 frozen embeddings and 13 fine-tuned models across 17 endpoints from the Polaris, ExpansionRx, and PXR challenges, using a margin-aware latent ability model in place of Bayesian Bradley-Terry ranking. 29 of 47 representations beat ECFP on latent ability, but none is expected to beat it on a new endpoint with probability above 0.95"
+      - title: "Do LLMs know when they are wrong about molecules? In-context property prediction with self-reported uncertainty"
+        authors: "Busch, Tacke, Albaraghtheh et al."
+        type: Preprint
+        venue: "arXiv, Oct 2026"
+        url: "https://arxiv.org/abs/2610.41745"
+        data: "SARS-CoV-2 Mpro pIC50, 1,006 compounds"
+        notes: "Benchmark: 150-compound test set with the remainder as an in-context pool; seven LLMs with self-reported uncertainty against eight classical baselines, screened for pre-training contamination"
       - title: "Mol-JEPA: a multimodal joint embedding predictive architecture for molecules"
         authors: "Rottach, Schieferdecker et al. (Boehringer Ingelheim)"
         type: Preprint
@@ -100,6 +114,13 @@ sections:
         url: "https://doi.org/10.64898/2026.09.15.751772"
         data: "Potency + ADMET"
         notes: "Benchmark for multi-task uncertainty estimation"
+      - title: "Evaluation of physics-based pose prediction and the role of receptor flexibility in a community antiviral blind challenge"
+        authors: "Khoualdi, Clark, Horton, Cole"
+        type: Publication
+        venue: "J. Chem. Inf. Model. 2026 (ASAP, accepted Oct 2026)"
+        url: "https://doi.org/10.1021/acs.jcim.6c02582"
+        data: "Ligand poses (SARS-CoV-2 and MERS-CoV Mpro)"
+        notes: "Participant: FEgrow templated growth with hybrid ML/MM; retrospective MCS-based templating reaches 74% of poses under 2 Å. ApoDock side-chain ensembles improve best-case poses, but tested scoring functions can't pick the native pose"
       - title: "Benchmarking experiments with external data, domain-specific features, and learning strategies for modeling ADME and potency of coronavirus main protease inhibitors"
         authors: "Titus, Palaniappan"
         type: Publication
@@ -214,6 +235,20 @@ sections:
     kind: community
     data_label: Data used
     papers:
+      - title: "A latent ability model for benchmarking molecular representations"
+        authors: "Dassanayake, McNutt, Rich (Inductive Bio)"
+        type: Preprint
+        venue: "ChemRxiv, Nov 2026"
+        url: "https://doi.org/10.26434/chemrxiv.15011649/v1"
+        data: "All 9 endpoints, challenge test set"
+        notes: "Benchmark of 35 frozen embeddings and 13 fine-tuned models across 17 endpoints from the Polaris, ExpansionRx, and PXR challenges, using a margin-aware latent ability model in place of Bayesian Bradley-Terry ranking. 29 of 47 representations beat ECFP on latent ability, but none is expected to beat it on a new endpoint with probability above 0.95"
+      - title: "When does active learning improve ADMET prediction? A multi-endpoint benchmark"
+        authors: "Najdovski, Hristova, Vodilovska, Ivanoska"
+        type: Preprint
+        venue: "bioRxiv, Oct 2026"
+        url: "https://doi.org/10.64898/2026.10.26.761649"
+        data: "8 regression endpoints (1,003–5,574 compounds each), chemotype cluster split"
+        notes: "Benchmark of seven acquisition strategies with Deep Ensembles and MC Dropout uncertainty. Gains depend on the endpoint and strategy, with diversity-aware acquisition the most consistently favorable; random acquisition remains a strong baseline"
       - title: "Human intestinal absorption revisited: the 1998 descriptors survive, and the method extends to permeability"
         authors: "Muskal, Wessel"
         type: Preprint
@@ -291,6 +326,13 @@ sections:
     kind: community
     data_label: Data used
     papers:
+      - title: "A latent ability model for benchmarking molecular representations"
+        authors: "Dassanayake, McNutt, Rich (Inductive Bio)"
+        type: Preprint
+        venue: "ChemRxiv, Nov 2026"
+        url: "https://doi.org/10.26434/chemrxiv.15011649/v1"
+        data: "pEC50 activity, challenge test set"
+        notes: "Benchmark of 35 frozen embeddings and 13 fine-tuned models across 17 endpoints from the Polaris, ExpansionRx, and PXR challenges, using a margin-aware latent ability model in place of Bayesian Bradley-Terry ranking. 29 of 47 representations beat ECFP on latent ability, but none is expected to beat it on a new endpoint with probability above 0.95"
       - title: "Evaluating autonomous LLM agents across molecular prediction and optimization benchmarks"
         authors: "Smbatyan, Ghukasyan, Petrosyan"
         type: Preprint
@@ -312,3 +354,16 @@ sections:
         url: "https://arxiv.org/abs/2608.22642"
         data: "pEC50 activity, ~4,300 compounds"
         notes: "Benchmark on cluster splits and the official challenge split"
+
+  - id: time-dependent-cyp450-challenge-data
+    title: Time-dependent CYP450 challenge data (2026)
+    kind: community
+    data_label: Data used
+    papers:
+      - title: "An agentic recursive self-improvement workflow finds competitive models in the OpenADMET time-dependent cytochrome P450 challenge"
+        authors: "Gu, Dai, Wang (NYU / RIT)"
+        type: Preprint
+        venue: "ChemRxiv, Nov 2026"
+        url: "https://doi.org/10.26434/chemrxiv.15013084/v1"
+        data: "TDI classification track"
+        notes: "Participant (6th of 62 overall, 2nd on CYP3A4): an LLM proposed and ran each successive modeling change, with a human relaying submissions. Rescoring all 68 candidates against the released labels raised macro-averaged MCC from 0.2269 to 0.4293, and attributes each gain to the component the iteration changed"
