@@ -10,6 +10,15 @@
       "description": ""
     },
     {
+      "id": "openadmet/ahr-chemeleon-v1",
+      "lastModified": "2026-12-01T19:26:30.000Z",
+      "private": false,
+      "cardData": {
+        "license": "apache-2.0"
+      },
+      "description": ""
+    },
+    {
       "id": "openadmet/chemprop-foundation-pretraining-weights",
       "lastModified": "2026-08-17T14:12:46.000Z",
       "private": false,
@@ -261,6 +270,16 @@
         "license": "apache-2.0"
       },
       "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenBind Blind Challenge 1 — Test Set\n\t\n\nTarget: Zika virus (ZIKV) NS2B-NS3 protease\nChallenge: OpenBind Blind Challenge 1, run by OpenBind in partnership with OpenADMET and the ASAP Discovery Consortium\nSubmission portal: huggingface.co/spaces/openadmet/openbind-blind-challenge-1\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nThis dataset provides the compound list for the first OpenBind Blind Challenge: 400\nsmall molecules, ranging from fragments to lead-like compounds, each with an… See the full description on the dataset page: https://huggingface.co/datasets/openadmet/openbind-blind-challenge-"
+    },
+    {
+      "id": "openadmet/pharebio-challenge-train-test",
+      "lastModified": "2026-12-14T19:57:20.000Z",
+      "private": false,
+      "cardData": {
+        "pretty_name": "OpenADMET Phare Bio ADMET Blind Challenge",
+        "license": "other"
+      },
+      "description": "\n\t\n\t\t\n\t\n\t\n\t\tPhare Bio ADMET Challenge Train/Test Dataset\n\t\n\nAn experimental ADMET dataset covering hERG inhibition, human liver microsomal clearance,\nMDCK-MDR1 permeability, plasma protein binding and renal proximal tubule cell cytotoxicity,\nreleased as part of the OpenADMET Phare Bio ADMET Blind Challenge.\nBlog posts:\n\nLaunch (December 15, 2026): Setting Sail on the Phare Bio x OpenADMET Blind Challenge\nAnnouncement: Expanding the ADMET Data Landscape for Antibiotic Discovery\n\nChallenge… See the full description on the dataset page: https://huggingface.co/datasets/openadmet/pharebio-challenge"
     },
     {
       "id": "openadmet/pka-modeling-data",
