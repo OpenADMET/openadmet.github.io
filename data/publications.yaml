@@ -326,6 +326,13 @@ sections:
     kind: community
     data_label: Data used
     papers:
+      - title: "Accelerating QSAR modeling with human-AI collaboration: a case study from a computational blind challenge"
+        authors: "Southiratn, Schwaller, Genheden (AstraZeneca / EPFL)"
+        type: Preprint
+        venue: "arXiv, Dec 2026 (NeurIPS 2026 ML4Molecules workshop)"
+        url: "https://arxiv.org/abs/2612.15914"
+        data: "pEC50 induction potency, 260-compound AS2 test set"
+        notes: "Participant (13th of 100 entries, in the top statistical tier; MAE 0.4221 ± 0.0285): a 12-day campaign pairing an LLM agent that implemented, ran and debugged the experiments with human authors who framed the problem, prioritized hypotheses and authorized the final submission"
       - title: "A latent ability model for benchmarking molecular representations"
         authors: "Dassanayake, McNutt, Rich (Inductive Bio)"
         type: Preprint
